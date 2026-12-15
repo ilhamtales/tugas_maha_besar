@@ -271,6 +271,45 @@ const Map<String, String> _en = {
   'Aktivitas': 'Activity',
   'Nama tampilan': 'Display name',
 
+  // pusat bantuan
+  'PANDUAN CEPAT': 'QUICK GUIDE',
+  'PERTANYAAN UMUM': 'FAQ',
+  'HUBUNGI KAMI': 'CONTACT US',
+  'Hubungkan perangkat': 'Connect a device',
+  'Buka tab Perangkat, tekan Tambah, lalu masukkan ID hardware dan kode klaim dari stiker di perangkat.':
+      'Open the Devices tab, tap Add, then enter the hardware ID and claim code from the sticker on the device.',
+  'Atur radius aman': 'Set the safe radius',
+  'Geser radius sesuai kebutuhan. Titik pusatnya adalah lokasi helm saat mulai dipantau.':
+      'Adjust the radius as needed. The center point is the helmet location when monitoring starts.',
+  'Aktifkan alarm': 'Turn on the alarm',
+  'Nyalakan Alarm Radius (Mode Aman). Jika helm keluar dari radius, HP kamu berbunyi dan menampilkan notifikasi.':
+      'Turn on Radius Alarm (Safe Mode). If the helmet leaves the radius, your phone sounds an alarm and shows a notification.',
+  'Bagaimana cara menghubungkan helm?': 'How do I connect a helmet?',
+  'Buka tab Perangkat lalu tekan Tambah. Masukkan ID hardware dan kode klaim 8 karakter dari stiker perangkat, beri nama dan kategori, lalu tekan Cari Perangkat. Setelah GPS terdeteksi, tentukan radius aman dan tekan Mulai Pantau.':
+      'Open the Devices tab and tap Add. Enter the hardware ID and the 8-character claim code from the device sticker, give it a name and category, then tap Find Device. Once GPS is detected, set the safe radius and tap Start Monitoring.',
+  'Apa itu radius aman?': 'What is the safe radius?',
+  'Jarak maksimal helm dari titik pusat pemantauan. Selama helm masih di dalam radius, statusnya Aman. Begitu keluar, alarm dan notifikasi aktif.':
+      'The maximum distance of the helmet from the monitoring center point. While the helmet is inside the radius, its status is Safe. Once it leaves, the alarm and notification go off.',
+  'Kenapa alarm tidak berbunyi?': 'Why does the alarm not sound?',
+  'Pastikan Peringatan perangkat dan Sirine alarm aktif di Pengaturan, Alarm Radius (Mode Aman) menyala untuk perangkat itu, izin notifikasi sudah diberikan, dan volume HP tidak dimatikan.':
+      'Make sure Device alerts and Alarm siren are on in Settings, Radius Alarm (Safe Mode) is on for that device, notification permission is granted, and your phone volume is not muted.',
+  'GPS tidak terdeteksi, apa yang harus dilakukan?': 'GPS is not detected, what should I do?',
+  'Pastikan perangkat menyala dan berada di tempat terbuka, bukan di dalam ruangan. Periksa lagi ID hardware dan kode klaim yang dimasukkan, lalu coba cari ulang.':
+      'Make sure the device is on and outdoors, not indoors. Double-check the hardware ID and claim code you entered, then search again.',
+  'Bagaimana memakai kunci biometrik?': 'How do I use the biometric lock?',
+  'Nyalakan Kunci biometrik di Pengaturan dan verifikasi dengan sidik jari. Setelah itu setiap aplikasi dibuka, HelmGuard meminta sidik jari. Fitur ini hanya ada di aplikasi HP yang punya sidik jari atau kunci layar.':
+      'Turn on Biometric lock in Settings and verify with your fingerprint. After that, HelmGuard asks for your fingerprint every time the app opens. This only works in the phone app on devices with a fingerprint or screen lock.',
+  'Seberapa sering riwayat dicatat?': 'How often is history recorded?',
+  'Posisi helm dicatat setiap 30 menit. Kamu bisa melihatnya di tab Riwayat, dan memfilter berdasarkan perangkat atau periode.':
+      'The helmet position is recorded every 30 minutes. You can see it in the History tab and filter by device or period.',
+  'Bagaimana menghapus perangkat?': 'How do I delete a device?',
+  'Buka tab Perangkat, pilih perangkat yang ingin dihapus, lalu tekan Hapus dan konfirmasi.':
+      'Open the Devices tab, choose the device you want to remove, then tap Delete and confirm.',
+  'Email disalin': 'Email copied',
+  'Kirim email': 'Send email',
+  'Ketuk untuk menyalin alamat email. Sertakan ID hardware perangkat saat melapor masalah.':
+      'Tap to copy the email address. Include the device hardware ID when reporting a problem.',
+
   // biometrik (state)
   'Kunci biometrik hanya tersedia di aplikasi HP (Android/iOS)':
       'Biometric lock is only available in the phone app (Android/iOS)',

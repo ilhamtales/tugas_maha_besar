@@ -4,6 +4,7 @@ import '../state/app_state.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
 import '../l10n.dart';
+import 'help_screen.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -166,7 +167,7 @@ class SettingsScreen extends StatelessWidget {
               title: 'Pusat bantuan',
               subtitle: 'Panduan perangkat & hubungi kami',
               trailing: Icon(Icons.chevron_right, color: C.textDim),
-              onTap: () => _soon(context),
+              onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => const HelpScreen())),
             ),
           ]),
           const SizedBox(height: 28),
@@ -230,10 +231,6 @@ class SettingsScreen extends StatelessWidget {
         ),
       ),
     );
-  }
-
-  void _soon(BuildContext context) {
-    ScaffoldMessenger.of(context).showSnackBar(const SnackBar(content: Text('Segera hadir')));
   }
 }
 
